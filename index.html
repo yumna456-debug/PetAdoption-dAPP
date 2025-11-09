@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 Paws & Tails Adoption</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">🐾 Paws & Tails Adoption Center 🌸</h1>
+            <p class="subtitle">Find your forever friend in our loving pet family</p>
+            <div class="wallet-status" id="walletStatus">
+                <span class="status-dot"></span>
+                <span>Wallet not connected</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="connection-section">
+                <button id="connect" class="connect-btn">
+                    <span class="btn-emoji">🔗</span>
+                    Connect MetaMask
+                </button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-emoji">🏠</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="totalPets">0</span>
+                        <span class="stat-label">Total Pets</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">💖</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="adoptedPets">0</span>
+                        <span class="stat-label">Adopted</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">🐾</div>
+                    <div class="stat-info">
+                        <span class="stat-number" id="availablePets">0</span>
+                        <span class="stat-label">Available</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pets-container" id="petsContainer">
+                <h2 class="section-title">🌸 Available Pets 🌸</h2>
+                <div class="pets-grid" id="petsGrid">
+                    <!-- Pets will be loaded here -->
+                </div>
+            </div>
+
+            <div class="confetti" id="confetti"></div>
+        </main>
+
+        <footer>
+            <p>Made with 💖 for our furry friends</p>
+            <p class="contract-address">Contract: 0x6dB927854Ccb09E242B442c16feC2047B883892d</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
